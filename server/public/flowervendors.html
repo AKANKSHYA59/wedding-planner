@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Venues</title>
+    <link rel="stylesheet" href="vendorscard.css">
+</head>
+<body>
+    <div class="vendor-container">
+        <div class="vendor-card" onclick="openModal('Patel Haven','Andheri', '★★★★★', '09-1236367', 'patel@example.com','http://blog.getsholidays.com/wp-content/uploads/2016/08/Huvina-Flower-Market-Bangalore-1024x651.jpg')">
+            <img src="http://blog.getsholidays.com/wp-content/uploads/2016/08/Huvina-Flower-Market-Bangalore-1024x651.jpg" alt="">
+            <div class="vendor-info">
+                <h2>Patel Haven</h2>
+                <p></p>
+                <div class="rating">
+                    <span>★★★★★</span>
+                </div>
+                <div class="actions">
+                    <a href="#" class="book">Book</a>
+                    <a href="#" class="favorite">Add to Favorites</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="vendor-card" onclick="openModal('Bloom Bazaar','Bandra', '★★★☆☆', '09-15587568', 'bazaar@example.com','https://i.pinimg.com/originals/b6/a2/32/b6a23203e0180df28d2edc5b3c2cbb72.jpg')">
+            <img src="https://i.pinimg.com/originals/b6/a2/32/b6a23203e0180df28d2edc5b3c2cbb72.jpg" alt="">
+            <div class="vendor-info">
+                <h2>Bloom Bazaar</h2>
+                <p></p>
+                <div class="rating">
+                    <span>★★★☆☆</span>
+                </div>
+                <div class="actions">
+                    <a href="#" class="book">Book</a>
+                    <a href="#" class="favorite">Remove Favorite</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="vendor-card" onclick="openModal('Floral Fables','Bandra', '★★★☆☆', '09-145887568', 'floral@example.com','https://i.pinimg.com/originals/6e/61/2f/6e612ff89ca59691f7bbc9eceb8e006b.jpg')">
+            <img src="https://i.pinimg.com/originals/6e/61/2f/6e612ff89ca59691f7bbc9eceb8e006b.jpg" alt="">
+            <div class="vendor-info">
+                <h2>Floral Fables</h2>
+                <p></p>
+                <div class="rating">
+                    <span>★★★☆☆</span>
+                </div>
+                <div class="actions">
+                    <a href="#" class="book">Book</a>
+                    <a href="#" class="favorite">Remove Favorite</a>
+                </div>
+            </div>
+        </div>
+    
+    
+        <!-- Modal -->
+    <div id="vendorModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="vendorName">Vendor Name</h2>
+            <img id="vendorImage" src="" alt="Venue Image">
+            <p><strong>Contact:</strong> <span id="vendorPhone"></span></p>
+            <p><strong>Email:</strong> <span id="vendorEmail"></span></p>
+            <p><strong>Location:</strong> <span id="vendorLocation"></span></p>
+            <div class="rating" id="vendorRating"></div>
+        </div>
+    </div>    
+
+    
+
+    
+    <script src="pop.js"></script>
+</body>
+</html>

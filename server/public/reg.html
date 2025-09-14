@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Vendor Registration</title>
+  <link rel="stylesheet" href="reg.css"> </head>
+<body>
+    <div class="registration-container">
+        <h1>Register as a Vendor</h1>
+        <form action="/submit" method="post">
+            <div class="vendor-info">
+                <h2>Vendor Information:</h2>
+                <label for="vendor_name">Vendor Name:</label>
+                <input type="text" id="vendor_name" name="vendor_name" required>
+
+                <label for="vendor_email">Email:</label>
+                <input type="email" id="vendor_email" name="vendor_email" required>
+
+                <label for="vendor_phone">Phone Number:</label>
+                <input type="tel" id="vendor_phone" name="vendor_phone" required>
+
+                <label for="vendor_category">Service Category:</label>
+                <select id="vendor_category" name="vendor_category" required>
+                <option value="">Select Category</option>
+                <option value="photoghrapher_videoghrapher">Photographer/Videoghrapher</option>
+                <option value="makeup">Makeup artist</option>
+                <option value="flower">Wedding flower</option>
+                <option value="cake">Wedding cake</option>
+                <option value="music">Music band</option>
+                <option value="food">Caterer</option>
+                <option value="jewellery">Jewellery</option>
+                </select>
+
+                <label for="vendor_description">Description of Services:</label>
+                <textarea id="vendor_description" name="vendor_description" required></textarea>
+
+                <label for="vendor_portfolio">Portfolio Link (Optional):</label>
+                <input type="url" id="vendor_portfolio" name="vendor_portfolio">
+
+                <label for="vendor_location">Location (City, State):</label>
+                <input type="text" id="vendor_location" name="vendor_location" required>
+
+                <label for="vendor_images">Upload Images (Multiple Allowed):</label>
+                <input type="file" id="vendor_images" name="vendor_images[]" multiple required>
+            </div>
+
+            <div class="account-creation">
+                <h2>Create Your Account:</h2>
+                <label for="vendor_email">Email:</label>
+                <input type="email" id="vendor_email" name="vendor_email" required>
+                <label for="password">Password:</label>
+                <input type="password" name="password" required>
+            </div>
+        
+            <button type="submit">Register</button>   
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+:root {
+  --clr1: hwb(351 49% 3%);
+  --clr2: rgb(236, 68, 90);
+  --clr3: #fff;
+  --clr4: #000;
+  --clr5: lightgray;
+  --clr6: yellow;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  text-transform: capitalize;
+  font-family: 'PT Sans', sans-serif;
+  border: none;
+}
+
+html {
+  font-size: 56%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+html::-webkit-scrollbar {
+  width: 1rem;
+}
+
+html::-webkit-scrollbar-thumb {
+  background: var(--clr1); /* Semicolon added */
+}
+
+section {
+  padding: 7rem 9%;
+  margin-top: 7rem;
+}
+
+.btn {
+  margin-top: 2rem;
+  padding: 1.3rem 4rem;
+  font-size: 1.5rem;
+  text-transform: capitalize;
+  letter-spacing: .1rem;
+  font-weight: 600;
+  background-color: var(--clr1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  outline: none;
+  color: var(--clr3);
+}
+
+btn:hover {
+  transform: translateY(-1rem);
+  transition: all .5s ease;
+}
+
+
+.title {
+  text-align: center;
+  font-size: 2.5rem;
+  letter-spacing: .2rem;
+}
+
+.title span {
+  color: var(--clr2);
+  font-size: 4rem;
+}
+
+.title p {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--clr4)
+}
+
+/*----------------------------header-----------------------------*/
+
+
+.head {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background: var(--clr1);
+    padding: 2rem 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .fa-heart {
+    color: red;
+  }
+  
+  .head a 
+  {
+    font-size: 3rem;
+    color: var(--clr3);
+    font-weight: 600;
+    letter-spacing: .1rem;
+    text-shadow: #d6d0d0;
+  }
+  
+  span {
+    color: var(--clr5);
+  }
+  
+
+  .head .navbar a {
+    font-size: 2.5rem;
+    padding-left: 1.5rem;
+    color: var(--clr3);
+  }
+  
+  
+  #menu-bar {
+    display: none;
+    color: var(--clr3);
+  }
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: white;
+  }
+  
+  .vendor-categories {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .category {
+    width: 150px;
+    height: 150px;
+    margin: 20px;
+    border: 1px solid #ccc;
+    background-color: white;
+    padding: 10px;
+  }
+  
+  .category img {
+    width: 70%;
+    height: 50%;
+  }
+
+  .modal-title {
+    font-size: 20px; /* Adjust the value for modal titles */
+  }
+  
+  .form-label {
+    font-size: 15px; /* Adjust the value for form labels */
+  }
+  
+  .registration h1 {
+    font-size: 24px; /* Adjust the value for the registration headline */
+  }
+
+  
+
+  
+  

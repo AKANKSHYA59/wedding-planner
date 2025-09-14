@@ -1,0 +1,76 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .registration-container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 40px;
+    background-color: #fcdbe0;
+    border: 1px solid hsl(0, 1%, 26%);
+    border-radius: 5px;
+  }
+
+  h1 {
+    text-align: center;
+    color: rgb(186, 11, 40);
+    margin-bottom: 20px;
+  }
+
+  /* Vendor Information */
+  .vendor-info {
+    margin-bottom: 20px;
+  }
+  
+  h2 {
+    text-align: left;
+    margin-bottom: 20px;
+  }
+  
+  form {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  label {
+    display: block;
+    margin-bottom: 5px;
+  }
+  
+  input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin-bottom: 15px
+  }
+  
+  input[type="file"] {
+    margin-bottom: 20px;
+  }
+  
+  button {
+    background-color: #4caf50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #3e8e41;
+  }
+
+  /* ... other styles ... */
+
+input, textarea, select {
+    outline: 2px solid #a9a2a2; /* Adjust the outline color and width as needed */
+  }
+  
+  button {
+    outline: none; /* Remove outline from button to prevent double outline */
+  }

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Venues</title>
+    <link rel="stylesheet" href="vendorscard.css">
+</head>
+<body>
+    <div class="vendor-container">
+        <div class="vendor-card" onclick="openModal('Glamour Guild','Andheri', '★★★★★', '09-1234267', 'gg@example.com','https://cdn0.weddingwire.in/vendor/2427/3_2/960/jpg/bridal-makeup-makeup-by-srilex-brdal-makeup-4_15_202427-158496042539244.jpeg')">
+            <img src="https://cdn0.weddingwire.in/vendor/2427/3_2/960/jpg/bridal-makeup-makeup-by-srilex-brdal-makeup-4_15_202427-158496042539244.jpeg" alt="">
+            <div class="vendor-info">
+                <h2>Glamour Guild</h2>
+                <p></p>
+                <div class="rating">
+                    <span>★★★★★</span>
+                </div>
+                <div class="actions">
+                    <a href="#" class="book">Book</a>
+                    <a href="#" class="favorite">Add to Favorites</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="vendor-card" onclick="openModal('Beauty Collection','Bandra', '★★★☆☆', '09-1554568', 'beauty@example.com','https://cdn0.weddingwire.in/vendor/3277/3_2/960/jpg/bridal-makeup-shraddha-shah-makeup-artist-bridal-makeup2_15_273277-158139798092428.jpeg')">
+            <img src="https://cdn0.weddingwire.in/vendor/3277/3_2/960/jpg/bridal-makeup-shraddha-shah-makeup-artist-bridal-makeup2_15_273277-158139798092428.jpeg" alt="">
+            <div class="vendor-info">
+                <h2>Beauty Collection</h2>
+                <p></p>
+                <div class="rating">
+                    <span>★★★☆☆</span>
+                </div>
+                <div class="actions">
+                    <a href="#" class="book">Book</a>
+                    <a href="#" class="favorite">Remove Favorite</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="vendor-card" onclick="openModal('Blush & Brush','Bandra', '★★★★☆', '09-1554568', 'b&b@example.com','https://cdn0.weddingwire.in/vendor/0778/3_2/960/jpg/makeupartists-salasa-makeover-bridalmakeup-2_15_430778-167023880786919.jpeg')">
+            <img src="https://cdn0.weddingwire.in/vendor/0778/3_2/960/jpg/makeupartists-salasa-makeover-bridalmakeup-2_15_430778-167023880786919.jpeg" alt="">
+            <div class="vendor-info">
+                <h2>Blush & Brush</h2>
+                <p></p>
+                <div class="rating">
+                    <span>★★★★☆</span>
+                </div>
+                <div class="actions">
+                    <a href="#" class="book">Book</a>
+                    <a href="#" class="favorite">Remove Favorite</a>
+                </div>
+            </div>
+        </div>
+        
+       
+    
+    
+        <!-- Modal -->
+    <div id="vendorModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="vendorName">Vendor Name</h2>
+            <img id="vendorImage" src="" alt="Venue Image">
+            <p><strong>Contact:</strong> <span id="vendorPhone"></span></p>
+            <p><strong>Email:</strong> <span id="vendorEmail"></span></p>
+            <p><strong>Location:</strong> <span id="vendorLocation"></span></p>
+            <div class="rating" id="vendorRating"></div>
+        </div>
+    </div>    
+
+    
+
+    
+    <script src="pop.js"></script>
+</body>
+</html>

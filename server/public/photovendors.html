@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Venues</title>
+    <link rel="stylesheet" href="vendorscard.css">
+</head>
+<body>
+    <div class="vendor-container">
+        <div class="vendor-card" onclick="openModal('Najariya Films','Andheri', '★★★★★', '09-1234567', 'lago@example.com','https://www.dipakstudios.com/gallery/1535303839A36I7935-Edit.jpg')">
+            <img src="https://www.dipakstudios.com/gallery/1535303839A36I7935-Edit.jpg" alt="">
+            <div class="vendor-info">
+                <h2>Najariya Films</h2>
+                <p></p>
+                <div class="rating">
+                    <span>★★★★★</span>
+                </div>
+                <div class="actions">
+                    <a href="#" class="book">Book</a>
+                    <a href="#" class="favorite">Add to Favorites</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="vendor-card" onclick="openModal('Shane Production','Panjim', '★★★★☆', '09-1234568', 'lala@example.com','https://shanewebber.com/wp-content/uploads/2018/09/best-wedding-portraits-combermere-abbey-10001.jpg')">
+            <img src="https://shanewebber.com/wp-content/uploads/2018/09/best-wedding-portraits-combermere-abbey-10001.jpg" alt="">
+            <div class="vendor-info">
+                <h2>Shane Producion</h2>
+                <p></p>
+                <div class="rating">
+                    <span>★★★★☆</span>
+                </div>
+                <div class="actions">
+                    <a href="#" class="book">Book</a>
+                    <a href="#" class="favorite">Remove Favorite</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="vendor-card" onclick="openModal('Rohan Photgraphy','Dadar', '★★★★★', '09-1234728', 'ak@example.com','http://www.dipakstudios.com/gallery/1535304191SAND4348.jpg')">
+            <img src="http://www.dipakstudios.com/gallery/1535304191SAND4348.jpg" alt="">
+            <div class="vendor-info">
+                <h2>MVB Production</h2>
+                <p></p>
+                <div class="rating">
+                    <span>★★★★★</span>
+                </div>
+                <div class="actions">
+                    <a href="#" class="book">Book</a>
+                    <a href="#" class="favorite">Add to Favorites</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="vendor-card" onclick="openModal('Rohan Photgraphy','Dadar', '★★★☆☆', '09-1234728', 'ps@example.com','https://images.squarespace-cdn.com/content/v1/588770911b631b203a2d6167/1513974917481-SA5J5E5WIOSNJ1XFPEYF/ke17ZwdGBToddI8pDm48kEP3XILZbd6clkwwwPPDzGJ7gQa3H78H3Y0txjaiv_0fDoOvxcdMmMKkDsyUqMSsMWxHk725yiiHCCLfrh8O1z5QPOohDIaIeljMHgDF5CVlOqpeNLcJ80NK65_fV7S1USJfBMlwhtiUUFKQ2Qtzx-UONIfB-9RFWha3Hf_VomFI5ck0MD3_q0rY3jFJjjoLbQ/Satnam-Photography-Indian-wedding-photography-london-4.jpg')">
+            <img src="https://images.squarespace-cdn.com/content/v1/588770911b631b203a2d6167/1513974917481-SA5J5E5WIOSNJ1XFPEYF/ke17ZwdGBToddI8pDm48kEP3XILZbd6clkwwwPPDzGJ7gQa3H78H3Y0txjaiv_0fDoOvxcdMmMKkDsyUqMSsMWxHk725yiiHCCLfrh8O1z5QPOohDIaIeljMHgDF5CVlOqpeNLcJ80NK65_fV7S1USJfBMlwhtiUUFKQ2Qtzx-UONIfB-9RFWha3Hf_VomFI5ck0MD3_q0rY3jFJjjoLbQ/Satnam-Photography-Indian-wedding-photography-london-4.jpg" alt="">
+            <div class="vendor-info">
+                <h2>APV FILMS</h2>
+                <p></p>
+                <div class="rating">
+                    <span>★★★☆☆</span>
+                </div>
+                <div class="actions">
+                    <a href="#" class="book">Book</a>
+                    <a href="#" class="favorite">Remove Favorite</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    
+        <!-- Modal -->
+    <div id="vendorModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="vendorName">Vendor Name</h2>
+            <img id="vendorImage" src="" alt="Venue Image">
+            <p><strong>Contact:</strong> <span id="vendorPhone"></span></p>
+            <p><strong>Email:</strong> <span id="vendorEmail"></span></p>
+            <p><strong>Location:</strong> <span id="vendorLocation"></span></p>
+            <div class="rating" id="vendorRating"></div>
+        </div>
+    </div>    
+
+    
+
+    
+    <script src="pop.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+/* Global styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .registration-container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 60px;
+    background-color: #fcdbe0;
+    border: 1px solid hsl(0, 1%, 26%);
+    border-radius: 5px;
+  }
+  
+  h1 {
+    text-align: center;
+    color: rgb(186, 11, 40);
+    margin-bottom: 20px;
+  }
+  
+  /* Vendor Information */
+  .vendor-info {
+    margin-bottom: 20px;
+  }
+  
+  label {
+    display: block;
+    margin-bottom: 5px;
+  }
+  
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  input[type="number"],
+  textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid hsl(0, 1%, 26%);
+    border-radius: 3px;
+    margin-bottom: 15px;
+  }
+  
+  textarea {
+    height: 100px;
+  }
+  
+  /* Account Creation */
+  .account-creation {
+    margin-bottom: 20px;
+  }
+  
+  /* Terms and Conditions */
+  .terms-conditions {
+    margin-bottom: 10px;
+  }
+  
+  /* Submit Button */
+  button {
+    background-color: red;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: pink;
+  }

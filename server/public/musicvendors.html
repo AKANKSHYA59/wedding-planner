@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Venues</title>
+    <link rel="stylesheet" href="vendorscard.css">
+</head>
+<body>
+    <div class="vendor-container">
+        <div class="vendor-card" onclick="openModal('Dhum Dhadak','Andheri', '★★★★★', '09-1786367', 'dhumdhadak@example.com','https://i.pinimg.com/originals/22/ca/48/22ca489506ff49c8b04ba7ec7869170e.jpg')">
+            <img src="https://i.pinimg.com/originals/22/ca/48/22ca489506ff49c8b04ba7ec7869170e.jpg" alt="">
+            <div class="vendor-info">
+                <h2>Dhum Dhadak</h2>
+                <p></p>
+                <div class="rating">
+                    <span>★★★★★</span>
+                </div>
+                <div class="actions">
+                    <a href="#" class="book">Book</a>
+                    <a href="#" class="favorite">Add to Favorites</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="vendor-card" onclick="openModal('Beat Boutique','Bandra', '★★★☆☆', '09-15234568', 'bb@example.com','https://tse1.mm.bing.net/th?id=OIP.foCmR0G5b_rxghCYSSjKWAHaE8&pid=Api&P=0&h=180')">
+            <img src="https://tse1.mm.bing.net/th?id=OIP.foCmR0G5b_rxghCYSSjKWAHaE8&pid=Api&P=0&h=180" alt="">
+            <div class="vendor-info">
+                <h2>Beat Boutique</h2>
+                <p></p>
+                <div class="rating">
+                    <span>★★★☆☆</span>
+                </div>
+                <div class="actions">
+                    <a href="#" class="book">Book</a>
+                    <a href="#" class="favorite">Remove Favorite</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="vendor-card" onclick="openModal('Rhythm Reign','Goregoan', '★★★☆☆', '09-145927568', 'R&R@example.com','https://images.squarespace-cdn.com/content/v1/5586070fe4b00e437dfaf04e/1548187348584-ON7DMH5EE22KQVZ2Y7RW/juhasz-music-connecticut-wedding-photographer-shaina-lee-photography-photo-3.jpg')">
+            <img src="https://images.squarespace-cdn.com/content/v1/5586070fe4b00e437dfaf04e/1548187348584-ON7DMH5EE22KQVZ2Y7RW/juhasz-music-connecticut-wedding-photographer-shaina-lee-photography-photo-3.jpg" alt="">
+            <div class="vendor-info">
+                <h2>Rhythm Reign</h2>
+                <p></p>
+                <div class="rating">
+                    <span>★★★☆☆</span>
+                </div>
+                <div class="actions">
+                    <a href="#" class="book">Book</a>
+                    <a href="#" class="favorite">Remove Favorite</a>
+                </div>
+            </div>
+        </div>
+    
+    
+        <!-- Modal -->
+    <div id="vendorModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="vendorName">Vendor Name</h2>
+            <img id="vendorImage" src="" alt="Venue Image">
+            <p><strong>Contact:</strong> <span id="vendorPhone"></span></p>
+            <p><strong>Email:</strong> <span id="vendorEmail"></span></p>
+            <p><strong>Location:</strong> <span id="vendorLocation"></span></p>
+            <div class="rating" id="vendorRating"></div>
+        </div>
+    </div>    
+
+    
+
+    
+    <script src="pop.js"></script>
+</body>
+</html>

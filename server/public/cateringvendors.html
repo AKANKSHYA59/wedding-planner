@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Venues</title>
+    <link rel="stylesheet" href="vendorscard.css">
+</head>
+<body>
+    <div class="vendor-container">
+        <div class="vendor-card" onclick="openModal('Savory Spread','Andheri', '★★★★★', '09-17789367', 'Savoryspread@example.com','https://tse3.mm.bing.net/th?id=OIP.33AQENuNFRLpaXZkBszYEwHaE4&pid=Api&P=0&h=180')">
+            <img src="https://tse3.mm.bing.net/th?id=OIP.33AQENuNFRLpaXZkBszYEwHaE4&pid=Api&P=0&h=180" alt="">
+            <div class="vendor-info">
+                <h2>Savory Spread</h2>
+                <p></p>
+                <div class="rating">
+                    <span>★★★★★</span>
+                </div>
+                <div class="actions">
+                    <a href="#" class="book">Book</a>
+                    <a href="#" class="favorite">Add to Favorites</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="vendor-card" onclick="openModal('Fab Destination','Bandra', '★★★☆☆', '09-15234568', 'deliciousdestination@example.com','https://tse2.mm.bing.net/th?id=OIP.jn34Jm41c9tTLIHikaNnwQAAAA&pid=Api&P=0&h=180')">
+            <img src="https://tse2.mm.bing.net/th?id=OIP.jn34Jm41c9tTLIHikaNnwQAAAA&pid=Api&P=0&h=180" alt="">
+            <div class="vendor-info">
+                <h2>Fab Destination</h2>
+                <p></p>
+                <div class="rating">
+                    <span>★★★☆☆</span>
+                </div>
+                <div class="actions">
+                    <a href="#" class="book">Book</a>
+                    <a href="#" class="favorite">Remove Favorite</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="vendor-card" onclick="openModal('Gourmet Caterings','Goregoan', '★★★☆☆', '09-1445627568', 'Gourmet@example.com','https://tse2.mm.bing.net/th?id=OIP.tFHp6hlA45Hypu2qOFc-XQHaE8&pid=Api&P=0&h=180')">
+            <img src="https://tse2.mm.bing.net/th?id=OIP.tFHp6hlA45Hypu2qOFc-XQHaE8&pid=Api&P=0&h=180" alt="">
+            <div class="vendor-info">
+                <h2>Gourmet Caterings</h2>
+                <p></p>
+                <div class="rating">
+                    <span>★★★☆☆</span>
+                </div>
+                <div class="actions">
+                    <a href="#" class="book">Book</a>
+                    <a href="#" class="favorite">Remove Favorite</a>
+                </div>
+            </div>
+        </div>
+    
+    
+        <!-- Modal -->
+    <div id="vendorModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="vendorName">Vendor Name</h2>
+            <img id="vendorImage" src="" alt="Venue Image">
+            <p><strong>Contact:</strong> <span id="vendorPhone"></span></p>
+            <p><strong>Email:</strong> <span id="vendorEmail"></span></p>
+            <p><strong>Location:</strong> <span id="vendorLocation"></span></p>
+            <div class="rating" id="vendorRating"></div>
+        </div>
+    </div>    
+
+    
+
+    
+    <script src="pop.js"></script>
+</body>
+</html>

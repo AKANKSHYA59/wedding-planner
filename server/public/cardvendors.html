@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Venues</title>
+    <link rel="stylesheet" href="vendorscard.css">
+</head>
+<body>
+    <div class="vendor-container">
+        <div class="vendor-card" onclick="openModal('Nimantran prints','Andheri', '★★★★★', '09-1234267', 'ved@example.com','https://imgmedia.lbb.in/media/2019/08/5d6917f94f273c34a350629e_1567168505198.jpg')">
+            <img src="https://imgmedia.lbb.in/media/2019/08/5d6917f94f273c34a350629e_1567168505198.jpg" alt="">
+            <div class="vendor-info">
+                <h2>Nimantran prints</h2>
+                <p></p>
+                <div class="rating">
+                    <span>★★★★★</span>
+                </div>
+                <div class="actions">
+                    <a href="#" class="book">Book</a>
+                    <a href="#" class="favorite">Add to Favorites</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="vendor-card" onclick="openModal('Forever prints','Bandra', '★★★☆☆', '09-1554568', 'vea@example.com','https://tse2.mm.bing.net/th?id=OIP.2iRpeIoZBQGv3foTL3XONQAAAA&pid=Api&P=0&h=180')">
+            <img src="https://tse2.mm.bing.net/th?id=OIP.2iRpeIoZBQGv3foTL3XONQAAAA&pid=Api&P=0&h=180" alt="">
+            <div class="vendor-info">
+                <h2>Forever prints</h2>
+                <p></p>
+                <div class="rating">
+                    <span>★★★☆☆</span>
+                </div>
+                <div class="actions">
+                    <a href="#" class="book">Book</a>
+                    <a href="#" class="favorite">Remove Favorite</a>
+                </div>
+            </div>
+        </div>
+        
+       
+    
+    
+        <!-- Modal -->
+    <div id="vendorModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="vendorName">Vendor Name</h2>
+            <img id="vendorImage" src="" alt="Venue Image">
+            <p><strong>Contact:</strong> <span id="vendorPhone"></span></p>
+            <p><strong>Email:</strong> <span id="vendorEmail"></span></p>
+            <p><strong>Location:</strong> <span id="vendorLocation"></span></p>
+            <div class="rating" id="vendorRating"></div>
+        </div>
+    </div>    
+
+    
+
+    
+    <script src="pop.js"></script>
+</body>
+</html>
